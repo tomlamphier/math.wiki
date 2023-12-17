@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 Kieth Devlin teaches math at Stanford. In his introduction to the book, he points out that college math has a much more theoretical emphasis than high school math.  The latter focuses on solving various types of problems using thinking templates of a sort.  College math, on the other hand,  goes in the direction of pure math, i.e. math without applications outside the field of math.  
 
