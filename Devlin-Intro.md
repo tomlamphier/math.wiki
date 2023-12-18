@@ -8,5 +8,8 @@ It can be quite a jolt to make the transition from high school to college math. 
 
 He says you have to let go of the urge to apply previous answers to new problems and simply think about each problem until you understand it.  And he says that you shouldn't rush to find an answer.  Another recommendation is to discuss problems with other students.  
 
-I find the higher-level math much more difficult.  I rarely solve a problem in one sitting.  I will struggle with it, give up temporarily, come back and try again.  Sometimes it takes 2 or 3 sessions to find a solution.  But I see what Devlin is talking about in that you can't rush.  When I am discouraged, I remind myself that real math isn't a casual pursuit.    
+I find the higher-level math much more difficult.  I rarely solve a problem in one sitting.  I will struggle with it, give up temporarily, come back and try again.  Sometimes it takes 2 or 3 sessions to find a solution.  But I see what Devlin is talking about in that you can't rush.  When I am discouraged, I remind myself that real math isn't a casual pursuit.   
+
+## TOC
+*  
 
