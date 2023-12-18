@@ -10,3 +10,11 @@ The last 100 years have seen a great expansion in mathematics.  The number of su
 ### 1.2 Notation
 
 Some of us are intimidated by mathematical notation.  Yet, math would be much harder to do without it.  The author points out that many fields (e.g. music) have their own special notation.  As the level of discussion becomes more complex and abstract, the more we rely on mathematical notation.  
+
+### 1.3 The Rise of Modern Math in 19th Century
+
+Up to about 150 years ago, mathematics was primarily focused on computation to solve problems.  But 19th century mathematicians began to work on more and more abstract problems, leading to a need for newer methods.  Pure math (math not tied to real-world problems) existed all along, but it began to take the fore.  
+
+For example, the simple function represented by an algebraic formula began to be put aside by a more abstract concept of a function as something that takes in a number and returns a number.  By doing this you could study the behavior of functions in new ways.  The old math gave way to modern math. Once you get past calculus in college, all the curriculum is part of modern math.
+
+Incidentally, the New Math movement of the 1960's was a largely failed attempt to introduce modern math to high school and elementary school students.  The author thinks that it might be best for things to stay the way they are in pre-college math because developing the ability to calculate and solve math problems might be a necessary first step towards more abstract math.
