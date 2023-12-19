@@ -18,3 +18,7 @@ Up to about 150 years ago, mathematics was primarily focused on computation to s
 For example, the simple function represented by an algebraic formula began to be put aside by a more abstract concept of a function as something that takes in a number and returns a number.  By doing this you could study the behavior of functions in new ways.  The old math gave way to modern math. Once you get past calculus in college, all the curriculum is part of modern math.
 
 Incidentally, the New Math movement of the 1960's was a largely failed attempt to introduce modern math to high school and elementary school students.  The author thinks that it might be best for things to stay the way they are in pre-college math because developing the ability to calculate and solve math problems might be a necessary first step towards more abstract math.
+
+1.4 Why Study Modern Math
+
+One reason for studying modern math is to appreciate it as an intellectual achievement on par with science, literature, and the arts.  A more practical reason is that the ability to apply rules and do calculations is not enough for us to be fully successful in whatever path we take in our careers and in life.  Often we are faced with problems or opportunities that do not fall into familiar categories--challenges that require us to think anew.  And studying modern math is an excellent way to build up our ability to understand complex abstract problems.  
