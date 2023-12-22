@@ -1,6 +1,6 @@
 ## Precision in Mathematical Discourse
 
-No surprise--math requires a degree of precision beyond everyday discourse.  Rather than discuss the whys and wherefores of this, it seems better to move on to what a typical mathematical argument is.  One of the fundamental building blocks of math os the proof.  A proof establishes the truth or falsity of a mathematical statement.  Such statements commonly fall into these categories:
+No surprise--math requires a degree of precision beyond everyday discourse.  Rather than discuss the whys and wherefores of this, it seems better to move on to what a typical mathematical argument is.  One of the fundamental building blocks of math is the proof.  A proof establishes the truth or falsity of a mathematical statement.  Such statements commonly fall into these categories:
 
 * Object _a_ has property _P_. 
 * Every object of type _T_ has property _P_.
