@@ -12,4 +12,7 @@ An example proof: The list of prime numbers is infinite.
 Assume that we make. an ordered list of all the prime numbers up to a given term.
 Example latex: $`\sqrt{3x-1}+(1+x)^2`$
 
+Block
+$$\sqrt{3x-1}+(1+x)^2$$
+
  
