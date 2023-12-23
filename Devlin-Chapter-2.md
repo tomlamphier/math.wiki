@@ -12,3 +12,22 @@
 These are _and, or, not_. The symbols are $`\wedge, \vee, \neg`$. And the LaTex symbols are \wedge, \vee, and \neg.  I know these operators from programming.  Parentheses and square brackets can be typed in from the keyboard, no need for a cmd.  
 
 Sometimes when you have a complex logical statement, it's difficult to make sense of it.  In this case, you can parse the stmt with a truth table.  [Example LaTex code for truth table](https://people.engr.tamu.edu/hlee42/csce222/truth-table.pdf) 
+
+2.3.  Implication
+
+Implication is the if-then of logic.  Devlin uses S`\Rightarrow`S, which is \Rightarrow in LateX.  The truth table for S`p \Rightarrow q`S is:
+$$\begin{array}{|c c|c|}
+% |c c|c| means that there are three columns in the table and
+% a vertical bar ’|’ will be printed on the left and right borders,
+% and between the second and the third columns.
+% The letter ’c’ means the value will be centered within the column,
+% letter ’l’, left-aligned, and ’r’, right-aligned.
+p & q & p \Rightarrow q\\ % Use & to separate the columns
+\hline % Put a horizontal line between the table header and the rest.
+T & T & T\\
+T & F & F\\
+F & T & T\\
+F & F & T\\
+\end{array}
+$$
+
