@@ -9,4 +9,6 @@
 
 2.2.  Logical Combinators
 
-These are _and, or, not_. The symbols are $`\wedge, \vee, \neg`$. And the LaTex symbols are \wedge, \vee, and \neg.   
+These are _and, or, not_. The symbols are $`\wedge, \vee, \neg`$. And the LaTex symbols are \wedge, \vee, and \neg.  I know these operators from programming.  Parentheses and square brackets can be typed in from the keyboard, no need for a cmd.  
+
+Sometimes when you have a complex logical statement, it's difficult to make sense of it.  In this case, you can parse the stmt with a truth table.  [Example LaTex code for truth table](https://people.engr.tamu.edu/hlee42/csce222/truth-table.pdf) 
