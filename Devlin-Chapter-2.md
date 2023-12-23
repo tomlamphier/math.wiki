@@ -33,3 +33,16 @@ F & F & T\\
 \end{array}
 $$
 
+I get confused sometimes with the above table. I feel like the last two lines should be F.  Devlin points out that $`\Rightarrow`$ is a conditional; p and q may be unrelated statements and still fulfill the truth table.  Conditional + causation is the stronger statement that says they are related.  Devlin says that the conditional by itself works out in practice. I have to take that on faith.
+
+There are a few ways to read $`p \Rightarrow q`$:
+
+* if p then q
+* p implies q
+* p is sufficient for q
+* p only if q
+* q if p
+* q whenever p
+* q is necessary for p
+ 
+
