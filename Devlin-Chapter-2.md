@@ -24,7 +24,7 @@ $$\begin{array}{|c c|c|}
 % The letter ’c’ means the value will be centered within the column,
 % letter ’l’, left-aligned, and ’r’, right-aligned.
 p & q & p \Rightarrow q\\ % Use & to separate the columns
-\hline % Put a horizontal line between the table header and the rest.
+% \hline % Put a horizontal line between the table header and the rest.
 T & T & T\\
 T & F & F\\
 F & T & T\\
