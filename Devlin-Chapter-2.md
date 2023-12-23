@@ -16,6 +16,7 @@ Sometimes when you have a complex logical statement, it's difficult to make sens
 2.3.  Implication
 
 Implication is the if-then of logic.  Devlin uses S`\Rightarrow`S, which is \Rightarrow in LateX.  The truth table for $`p \Rightarrow q`$ is:
+
 $$\begin{array}{|c c|c|}
 % |c c|c| means that there are three columns in the table and
 % a vertical bar ’|’ will be printed on the left and right borders,
