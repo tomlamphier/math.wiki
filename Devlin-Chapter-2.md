@@ -45,5 +45,5 @@ There are a few ways to read $`p \Rightarrow q`$:
 * q whenever p
 * q is necessary for p
  
-If, and only if (iff) is special case of implication that works both ways.  Synonyms are _equivalent_ and _necessary and sufficient_. The symbol for iff is $`\Doublearrow`$, LaTex \Doublearrow.
+If, and only if (iff) is special case of implication that works both ways.  Synonyms are _equivalent_ and _necessary and sufficient_. The symbol for iff is $`\iff`$, LaTex \iff.
 
