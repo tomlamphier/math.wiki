@@ -7,5 +7,6 @@
 * There is an object of type _T_ having property _P_.
 * If statement _A_ then statement _B_.
 
+2.2.  Logical Combinators
 
- 
+These are _and, or, not_. The symbols are $`\and, \or, \not`$.
