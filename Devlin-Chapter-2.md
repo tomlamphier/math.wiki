@@ -9,4 +9,4 @@
 
 2.2.  Logical Combinators
 
-These are _and, or, not_. The symbols are $`\and, \or, \not`$.
+These are _and, or, not_. The symbols are $`\wedge, \vee, \neg`$. And the LaTex symbols are \wedge, \vee, and \neg.   
