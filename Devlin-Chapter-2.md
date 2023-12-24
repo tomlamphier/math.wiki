@@ -47,3 +47,10 @@ There are a few ways to read $`p \Rightarrow q`$:
  
 If, and only if (iff) is special case of implication that works both ways.  Synonyms are _equivalent_ and _necessary and sufficient_. The symbol for iff is $`\iff`$, LaTex \iff.
 
+2.4.  Quantifiers
+
+Quantifiers mean _how many?_. There are two:
+
+* for all, represented by `S\forall`$, which is \forall in LaTex code.
+* there exists, represented by `$\exists`$, \exists in LaTex.
+
