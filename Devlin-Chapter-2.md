@@ -51,6 +51,6 @@ If, and only if (iff) is special case of implication that works both ways.  Syno
 
 Quantifiers mean _how many?_. There are two:
 
-* for all, represented by `$\forall`$, which is \forall in LaTex code.
-* there exists, represented by `$\exists`$, \exists in LaTex.
+* for all, represented by $`\forall`$, which is \forall in LaTex code.
+* there exists, represented by $`\exists`$, \exists in LaTex.
 
