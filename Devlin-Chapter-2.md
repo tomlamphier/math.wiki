@@ -9,13 +9,13 @@
 
 2.2.  Logical Combinators
 
-These are _and, or, not_. The symbols are $`\wedge, \vee, \neg`$. And the LaTex symbols are \wedge, \vee, and \neg.  I know these operators from programming.  Parentheses and square brackets can be typed in from the keyboard, no need for a cmd.  
+These are _and, or, not_. The symbols are $`\wedge, \vee, \neg`$. And the LaTeX symbols are \wedge, \vee, and \neg.  I know these operators from programming.  Parentheses and square brackets can be typed in from the keyboard, no need for a cmd.  
 
-Sometimes when you have a complex logical statement, it's difficult to make sense of it.  In this case, you can parse the stmt with a truth table.  [Example LaTex code for truth table](https://people.engr.tamu.edu/hlee42/csce222/truth-table.pdf) 
+Sometimes when you have a complex logical statement, it's difficult to make sense of it.  In this case, you can parse the stmt with a truth table.  [Example LaTeX code for truth table](https://people.engr.tamu.edu/hlee42/csce222/truth-table.pdf) 
 
 2.3.  Implication
 
-Implication is the if-then of logic.  Devlin uses $`\Rightarrow`$, which is \Rightarrow in LateX.  The truth table for $`p \Rightarrow q`$ is:
+Implication is the if-then of logic.  Devlin uses $`\Rightarrow`$, which is \Rightarrow in LaTeX.  The truth table for $`p \Rightarrow q`$ is:
 
 $$\begin{array}{|c c|c|}
 % |c c|c| means that there are three columns in the table and
@@ -51,6 +51,6 @@ If, and only if (iff) is special case of implication that works both ways.  Syno
 
 Quantifiers mean _how many?_. There are two:
 
-* for all, represented by $`\forall`$, which is \forall in LaTex code.
-* there exists, represented by $`\exists`$, \exists in LaTex.
+* for all, represented by $`\forall`$, which is \forall in LaTeX code.
+* there exists, represented by $`\exists`$, \exists in LaTeX.
 
