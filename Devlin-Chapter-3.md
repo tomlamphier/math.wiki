@@ -10,7 +10,7 @@ There is no special format for proofs.  That said, a proof often is stated as a 
 
 You start with trying to prove some statement $`\phi`$.  It may be difficult to prove $`\phi`$ directly, so you take the approach of proving the opposite, namely $`\neg\phi`$.  If your chain of reasoning leads to something that is impossible then you have a contradiction.  Since you can't derive a contradiction from a true statement, the original $`\phi`$ must be correct after all.
 
-Interestingly, this has a tie-in with the contrapositive of a conditional.  If $`p \Rightarrow q`$ then $`\neg q \Rightarrow \neg p`$.  Going back to the above case with $`\phi`$, we try to prove $`\neg \phi`$ and get a contradiction, in other words, $`\neg \phi \Rightarrow F`$  This leads us by the contrapositive to $`T \Rightarrow \phi`#  So by modus ponens, $`\phi`$ is true.  
+Interestingly, this has a tie-in with the contrapositive of a conditional.  If $`p \Rightarrow q`$ then $`\neg q \Rightarrow \neg p`$.  Going back to the above case with $`\phi`$, we try to prove $`\neg \phi`$ and get a contradiction, in other words, $`\neg \phi \Rightarrow F`$  This leads us by the contrapositive to $`T \Rightarrow \phi`$  So by modus ponens, $`\phi`$ is true.  
 
 Note:  By modus ponens, $`p \Rightarrow q \wedge p`$ establishes q as true. 
 
