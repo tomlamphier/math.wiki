@@ -31,4 +31,6 @@ Sometimes you want to prove the biconditional $`p \iff q`$ (aka iff or equivalen
 The _exists_ quantifier is very direct, whereas the _for all_ requires some abstraction.  One way to work with a _for all_ proof is to choose an arbitrary value and prove that it fulfills the condition you are trying to prove.  Arbitrary, in this case, means any member of the set under consideration.  For example,
 if our statement is $`(\forall x \in \mathbb R)P(x)`$ where P(x) is some property, we would choose an arbitrary real number and show that it has property P.
 
+Note: One strategy that is useful from time to time is to divide a problem statement into cases and solve each one separately.  
+
 3.5.  Induction
