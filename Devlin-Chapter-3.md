@@ -2,7 +2,7 @@
 
 3.1.  What is a proof?
 
-A proof is something you logically construct to establish a mathematical truth and communicate it to others.  Since you want others to understand your reasoning, you have to aim for readability over and above logical correctness.  Some proofs are very difficult to grasp;  at college level, you might need anything from 15 minutes to several hours to get the meaning of a given proof. 
+A proof is something you logically construct to establish a mathematical truth and communicate it to others.  Since you want people to understand your reasoning, you have to aim for readability over and above logical correctness.  Some proofs are very difficult to grasp;  at college level, you might need anything from 15 minutes to several hours to get the meaning of a given proof. 
 
 There is no special format for proofs.  That said, a proof often is stated as a theorem, followed by the body, and ending with a [].  
 
