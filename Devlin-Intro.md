@@ -11,7 +11,7 @@ He says you have to let go of the urge to apply previous answers to new problems
 I find the higher-level math much more difficult.  I rarely solve a problem in one sitting.  I will struggle with it, give up temporarily, come back and try again.  Sometimes it takes 2 or 3 sessions to find a solution.  But I see what Devlin is talking about in that you can't rush.  When I am discouraged, I remind myself that real math isn't a casual pursuit.   
 
 ## TOC
-*  [Chapter 1](./Devlin-Chapter-1)
-*  [Chapter 2](./Devlin-Chapter-2)
-*  [Chapter 3](./Devlin-Chapter-3)
+*  [Chapter 1 - Intro](./Devlin-Chapter-1)
+*  [Chapter 2 - Logic](./Devlin-Chapter-2)
+*  [Chapter 3 - Proofs](./Devlin-Chapter-3)
 
