@@ -13,4 +13,5 @@ I find the higher-level math much more difficult.  I rarely solve a problem in o
 ## TOC
 *  [Chapter 1](./Devlin-Chapter-1)
 *  [Chapter 2](./Devlin-Chapter-2)
+*  [Chapter 3](./Devlin-Chapter-3)
 
