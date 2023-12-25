@@ -24,7 +24,7 @@ A conditional has the form $`p \Rightarrow q`$.  If you remember the truth table
 
 An alternative to proving $`p \Rightarrow q`$ is to prove the contrapositive, i.e. $`\neg q \Rightarrow \neg p`$. This works because a conditional and its contrapositive are equivalent.
 
-Sometimes you want to prove the biconditional $`p \iff q`$, aka if and only if or equivalence. This comes down to proving both $`p \Rightarrow q`$ and $`q \Rightarrow p`$.
+Sometimes you want to prove the biconditional $`p \iff q`$ (aka iff or equivalence). This comes down to proving both $`p \Rightarrow q`$ and $`q \Rightarrow p`$.
 
 3.4.  Proving quantified statements
 
