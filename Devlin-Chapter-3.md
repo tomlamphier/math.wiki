@@ -34,3 +34,5 @@ if our statement is $`(\forall x \in \mathbb R)P(x)`$ where P(x) is some propert
 Note: One strategy that is useful from time to time is to divide a problem statement into cases and solve each one separately.  
 
 3.5.  Induction
+
+Induction is a specialized kind of proof that deals with repeating patterns that occur with natural numbers.  A familiar example is $`sum_{i=1}^{n} n_i = \frac{n(n+1)}{2}`$
