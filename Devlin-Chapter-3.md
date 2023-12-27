@@ -35,5 +35,5 @@ Note: One strategy that is useful from time to time is to divide a problem state
 
 3.5.  Induction
 
-Induction is a specialized kind of proof that deals with repeating patterns that occur with natural numbers.  A familiar example is $`\sum_{i=1}^{n} n_i = \frac{n(n+1)}{2}`$
-$$\sum_{i=1}^{10} t_i$$
+Induction is a specialized kind of proof that deals with repeating patterns that occur with natural numbers.  A familiar example is:
+$$\sum_{i=1}^{n} n_i = \frac{n(n+1)}{2}$$
