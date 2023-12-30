@@ -14,4 +14,5 @@ I find the higher-level math much more difficult.  I rarely solve a problem in o
 *  [Chapter 1 - Intro](./Devlin-Chapter-1)
 *  [Chapter 2 - Logic](./Devlin-Chapter-2)
 *  [Chapter 3 - Proofs](./Devlin-Chapter-3)
+*. [Chapter 4 - Applying Proofs](./Devlin-Chapter-4)
 
