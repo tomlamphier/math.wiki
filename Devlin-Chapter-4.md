@@ -17,3 +17,4 @@ Rearranging
 $$r' - r = b(q - q')$$
 $$|r' - r| = b|q - q'|$$
 With some manipulation, we derive $`|q - q'| < 1`$, hence q = q' and q and r are unique. 
+$$\qed$$
