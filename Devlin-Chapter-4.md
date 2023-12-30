@@ -18,3 +18,8 @@ $$r' - r = b(q - q')$$
 $$|r' - r| = b|q - q'|$$
 With some manipulation, we derive $`|q - q'| < 1`$, hence q = q' and q and r are unique. 
 $$\square$$
+
+### Extending Division Theorem
+
+We can extend the above theorem to allow b < 0.  Given integers a, b, where b < 0 we can solve the 
+equation $`1a = q'|b| + r'`$ for q' and r' because we've already proven that we can find a unique q and r when b is positive.  Now we set q = -q', and r = r'.  Putting q and r into $`a = qb + r`$ gives us a. 
