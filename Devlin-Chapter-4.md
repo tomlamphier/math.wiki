@@ -24,3 +24,5 @@ $$\square$$
 We can extend the above theorem to allow b < 0.  The new version reads: Let $`a, b`$ be integers, $`b \neq 0`$. Then there exist unique integers $`q, r`$ such that $`a = qb + r,  0 <= r < |b|`$.
 
 Given integers a, b, where b < 0 we can solve the equation $`(1) a = q'|b| + r'`$ for q' and r' because we've already proven that we can find a unique q and r when b is positive.  Now we set q = -q', and r = r'.  Putting q and r into $`a = qb + r`$ gives us a. We can show that q and r are unique by going back to equation (1). 
+
+Note: When non-zero integer b divides evenly into integer a (no remainder), we say "b divides a" or write b|a.
