@@ -1,4 +1,6 @@
 ## Applying Proofs
 
 
-$$\newtheorem{name}{What to prove}$$
+$$\usepackage{amsthm}
+
+\newtheorem{name}{What to prove}$$
