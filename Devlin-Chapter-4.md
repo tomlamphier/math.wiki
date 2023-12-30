@@ -1,6 +1,9 @@
 ## Applying Proofs
 
+### Theorem 4.1.1  Division Theorem
 
-$$\usepackage{amsthm}$$
+$$Let a,b be integers, b > 0. Then there are unique integers q, r such that 
 
-$$\newtheorem{name}{What to prove}$$
+   a = qb + r,  0 <= r < b
+
+$$
