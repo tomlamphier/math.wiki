@@ -6,4 +6,14 @@ The theorem states: Let $`a, b`$ be integers, $`b \neq 0`$. Then there exist uni
 
 The proof consists of two parts: first, showing that there are q and r values that fulfill $`a = qb + r`$ and second, that $`q`$ and $`r`$ are unique.
 
-1. Rearrange the equation to $`a - qb = r`$.  Look for a value for $`q`$ (we will call it k) that gives us an r >= 0.  We can demonstrate that k = 
+1. Rearrange the equation to $`a - qb = r`$.  Look for a value for $`q`$ (we will call it k) that gives us an r >= 0.  We can demonstrate that $`k = -|a|`$ works. Now we take the k that gives us the smallest r >= 0 and relabel it q.  
+
+2. Returning to $`a = qb + r`$, we can show by contradiction that 0 <= r < b.  So we have done the first part of our proof.
+
+3. On to the uniqueness property.  We assume that there is another q and r (primed) that give us a.  
+$$a = qb + r = q'b + r'$$
+Rearranging
+
+$$r' - r = b(q - q')$$
+$$|r' - r| = b|q - q'|$$
+With some manipulation, we derive $`|q - q'| < 1`$, hence q = q' and q and r are unique. 
