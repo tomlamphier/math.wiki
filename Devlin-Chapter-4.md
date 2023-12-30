@@ -1,6 +1,6 @@
 ## Applying Proofs
 
 
-$$\usepackage{amsthm}
+$$\usepackage{amsthm}$$
 
-\newtheorem{name}{What to prove}$$
+$$\newtheorem{name}{What to prove}$$
