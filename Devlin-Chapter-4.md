@@ -51,6 +51,6 @@ and reals for measurement.  It was only in the 19th century that the two were un
 One of the concepts we use to discuss the properties of numbers is the number line, an uninterrupted stretch of numbers.  An open interval is denoted by parens, for example (a, b).  This includes everything
 between a and b, but excludes the endpoints.  A closed interval, denoted by brackets, includes everything between the endpoints and the endpoints.  Half-open is one side open, the other closed.  
 
-An interval is a set of numbers, for example [1, 3] is $`{(\forall a \in \mathbb R| 1 <= a <= 3)} 
+An interval is a set of numbers, for example [1, 3] is $`{(\forall a \in \mathbb R| 1 <= a <= 3)}`$
 
 The rational number line has holes, places where there are no numbers, where irrationals would go.  
