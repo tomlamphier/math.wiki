@@ -26,3 +26,16 @@ We can extend the above theorem to allow b < 0.  The new version reads: Let $`a,
 Given integers a, b, where b < 0 we can solve the equation $`(1) a = q'|b| + r'`$ for q' and r' because we've already proven that we can find a unique q and r when b is positive.  Now we set q = -q', and r = r'.  Putting q and r into $`a = qb + r`$ gives us a. We can show that q and r are unique by going back to equation (1). 
 
 Note: When non-zero integer b divides evenly into integer a (no remainder), we say "b divides a" or write b|a.
+
+### Fundamental Theorem of Arithmetic
+
+Any natural number greater than 1 is either a prime or decomposable into prime factors which are unique except possibly for the order in which they are written.  
+
+Part 1 decomposition
+
+Assume that there is an n composite that cannot be reduced into prime factors.  Let's take the smallest n.  Since it is a composite, it can be expressed as n = ab.  The factors a and b are either primes or decomposable into prime factors because they are smaller than n, the smallest non-decomposable.  Thus we have a contradiction, as n can be decomposed into prime factors.  
+
+Part 2 uniqueness
+
+Euclid's Lemma states that if p is a prime and divides some composite n = ab, then p must divide either or both factors a and b.  We will use this lemma to prove the uniqueness of prime decomposition.  Suppose we have a composite that can genuinely be decomposed into different prime factors.  Let's take the smallest such number, n.  
+$$n = p_1 . p_2 . p_3 . ... p_n = q_1 . q_2 . q_3. ... q_n$$ 
