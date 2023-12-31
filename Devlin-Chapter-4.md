@@ -39,4 +39,6 @@ Assume that there is an n composite that cannot be reduced into prime factors.  
 
 Euclid's Lemma states that if p is a prime and divides some composite n = ab, then p must divide either or both factors a and b.  We will use this lemma to prove the uniqueness of prime decomposition.  Suppose we have a composite that can genuinely be decomposed into different prime factors.  Let's take the smallest such number, n.  
 $$n = p_1 . p_2 . p_3 . ... p_n = q_1 . q_2 . q_3. ... q_n$$ 
-$`p_1`$ divides n. By Euclid's Lemma, it must divide one of $`q_i`$.  So if we divide n by $`p_1`$, we get a smaller number that must have unique prime factorization, as it is less than the smallest composite 
+$`p_1`$ divides n. By Euclid's Lemma, it must divide one of $`q_i`$.  So if we divide n by $`p_1`$, we get a smaller number that must have unique prime factorization.  So we reach a contradiction: our original n did have unique prime factorization.
+
+$`\square`$
