@@ -53,4 +53,4 @@ between a and b, but excludes the endpoints.  A closed interval, denoted by brac
 
 An interval is a set of numbers, for example [1, 3] is $`{(\forall a \in \mathbb R| 1 <= a <= 3)}`$
 
-The rational number line has holes, places where there are no numbers, where irrationals would go.  
+The rational number line has holes, places where there are no numbers where irrationals would go.  
