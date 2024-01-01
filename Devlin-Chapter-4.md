@@ -61,4 +61,9 @@ $$((\forall a \in A)(a <= b)) \wedge (c \text{ is upper bound of A} \Rightarrow 
 
 And we say b is lub(A).
 
-The _Completeness Property_ of real numbers says that any nonempty set of real numbers that has an upper bound has aleast upper bound in $`\mathbb R`$. 
+The _Completeness Property_ of real numbers says that any nonempty set of real numbers that has an upper bound has a least upper bound in $`\mathbb R`$. 
+
+### Theorem:  The rational line $`\mathbb Q`$ does not have the completeness property.
+
+We start with a set A:  $`A = {\forall r \in \mathbb Q | r >= 0, r^2 < 2}`$. 2 is an upper bound, but what about a least upper bound?  Let's assume x is an upper bound of A.  x could be > $`\sqrt 2`$ or less than $`\sqrt 2`$, but not equal.  
+
