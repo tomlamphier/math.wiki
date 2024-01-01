@@ -72,4 +72,4 @@ Let's deal with the less than case first.  Using some algebra and a sufficiently
 ## 4.2. Sequences
 
 Suppose we associate each natural number n with a real number $`a_n`$. The set of all these numbers $`a_n`$, arranged according to the index n is called a *sequence*. We denote the sequence by:
-$$\\{a\\}$$
+$$\\{a_n\\}_{n=0}^\infty$$
