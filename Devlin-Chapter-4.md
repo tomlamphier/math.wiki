@@ -69,3 +69,7 @@ We start with a set A:  $`A = \{\forall r \in \mathbb Q | r >= 0, r^2 < 2\}`$. 2
 
 Let's deal with the less than case first.  Using some algebra and a sufficiently large n, we compute a number that is greater than x, but still in A, thus the less than case leads to a contradiction.  Taking the greater than case, we use a similar approach to show that there is a number smaller than x that is still an upper bound, again leading to a contradiction. Net result is that for any upper bound we choose, we can find a value that invalidates it as the least upper bound. 
 
+## 4.2. Sequences
+
+Suppose we associate each natural number n with a real number $`a_n`$. The set of all these numbers $`a_n`$, arranged according to the index n is called a *sequence*. We denote the sequence by:
+$$\{a_n\}_n=1^\infty$$
