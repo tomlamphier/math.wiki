@@ -60,3 +60,5 @@ Given a set A, an upper bound is some number b where every member of A is <= b. 
 $$((\forall a \in A)(a <= b)) \wedge (c \text{ is upper bound of A} \Rightarrow (b <=c))$$ 
 
 And we say b is lub(A).
+
+The _Completeness Property_ of real numbers says that any nonempty set of real numbers that has an upper bound has aleast upper bound in $`\mathbb R`$. 
