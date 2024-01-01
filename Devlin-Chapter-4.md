@@ -65,5 +65,5 @@ The _Completeness Property_ of real numbers says that any nonempty set of real n
 
 ### Theorem:  The rational line $`\mathbb Q`$ does not have the completeness property.
 
-We start with a set A:  $`A = {\forall r \in \mathbb Q | r >= 0, r^2 < 2}`$. 2 is an upper bound, but what about a least upper bound?  Let's assume x is an upper bound of A.  x could be > $`\sqrt 2`$ or less than $`\sqrt 2`$, but not equal.  
+We start with a set A:  $`A = \{\forall r \in \mathbb Q | r >= 0, r^2 < 2\}`$. 2 is an upper bound, but what about a least upper bound?  Let's assume x is an upper bound of A.  x could be > $`\sqrt 2`$ or less than $`\sqrt 2`$, but not equal.  
 
