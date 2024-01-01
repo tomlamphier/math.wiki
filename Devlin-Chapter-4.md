@@ -53,4 +53,6 @@ between a and b, but excludes the endpoints.  A closed interval, denoted by brac
 
 An interval is a set of numbers, for example [1, 3] is $`{(\forall a \in \mathbb R| 1 <= a <= 3)}`$
 
-The rational number line has holes, places where there are no numbers where irrationals would go.  
+The rational number line has holes, places where there are no numbers where irrationals would go.  Between any two rational numbers there exists another rational--this id the _density_ property.
+
+Given a set A, an upper bound is some number b where every member of A is <= b.  This would apply whether we are talking about real numbers, integers, or rationals.  Note: b must be in the same number system (eg real for a real set). b is a least upper bound if it has the additional property where any c that is an upper bound of A is >= b. 
