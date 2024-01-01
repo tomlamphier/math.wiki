@@ -58,3 +58,5 @@ The rational number line has holes, places where there are no numbers (where irr
 Given a set A, an upper bound is some number b where every member of A is <= b.  This would apply whether we are talking about real numbers, integers, or rationals.  Note: b must be in the same number system (eg real for a real set). b is a least upper bound if it has the additional property where any c that is an upper bound of A is >= b. The notation is:
 
 $$((\forall a \in A)(a <= b)) \wedge (c \text{ is upper bound of A} \Rightarrow (b <=c))$$ 
+
+And we say b is lub(A).
