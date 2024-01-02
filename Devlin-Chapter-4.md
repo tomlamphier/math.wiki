@@ -77,4 +77,4 @@ $$\\{a_n\\}_{n=0}^\infty = a_1, a_2, a_3, \dots, a_n, \dots $$
 Some sequences have the property that the numbers in the sequence get arbitrariy closer and closer to some fixed number.  The notation for this is:
 $$a_n \rightarrow a \texttt{ as }n \rightarrow \infty$$ 
 or $$\lim\limits_{n \to \infty} a_n \rightarrow a$$
-formally $`(\forall \epsilon > 0)(\exists n \in \mathbb N)(\forall m >= n)(|a_n - a| < \epsilon)`$
+formally $`(\forall \epsilon > 0)(\exists n \in \mathbb N)(\forall m >= n)(|a_m - a| < \epsilon)`$
