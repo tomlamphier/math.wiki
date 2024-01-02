@@ -73,3 +73,8 @@ Let's deal with the less than case first.  Using some algebra and a sufficiently
 
 Suppose we associate each natural number n with a real number $`a_n`$. The set of all these numbers $`a_n`$, arranged according to the index n is called a *sequence*. We denote the sequence by:
 $$\\{a_n\\}_{n=0}^\infty = a_1, a_2, a_3, \dots, a_n, \dots $$
+
+Some sequences have the property that the numbers in the sequence get arbitrariy closer and closer to some fixed number.  The notation for this is:
+$$a_n \rightarrow a as n \rightarrow \infty$$ 
+or 
+$$\lim\limits_{n \to \infty} a_n \rightarrow a$$
