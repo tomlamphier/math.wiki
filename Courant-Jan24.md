@@ -9,6 +9,6 @@ The author demonstrates a way to convert a decimal number to base-7 by repeatedl
 Using (1), we can see that any digit _d_ is greater than or equal to zero and less than _a_.  So if we divide the number by _a_ the following happens:
 
    * We get a remainder equal to the rightmost digit.
-   * The remaining digits get shifted one position to the right.
+   * The rest of the digits get shifted one position to the right.
 
 Repeating this process gives us a list of remainders; if we reverse the list, we get the original number expressed in base-a.
