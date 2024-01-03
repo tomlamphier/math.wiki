@@ -5,7 +5,7 @@ Courant, Richard, et al, _What is Mathematics?_, New York, Oxford University Pre
 This is a very challenging textbook from Professor Sokolowski's math class of 1969.  I've always wanted to go back to it and try to understand what I didn't back then.  My notes consist of the two sections below.
 
 ### Exercises
-* [January, 2024](.Courant-Jan24)
+* [January, 2024](./Courant-Jan24)
 
 ### Chapter Notes
 
