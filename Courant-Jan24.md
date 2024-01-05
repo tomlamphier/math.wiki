@@ -12,3 +12,5 @@ Using (1), we can see that any digit _d_ is greater than or equal to zero and le
    * The rest of the digits get shifted one position to the right.
 
 Repeating this process gives us a list of remainders; if we reverse the list, we get the original number expressed in base-a.
+
+Note:  This works for going from decimal to another base, but not _vice versa_, unless you know how to divide in the other base.
