@@ -6,6 +6,15 @@ We take a side trip to consider calculating in bases other than 10.  If you want
 
 To convert a base-10 representation to another base, you repeatedly divide by the new base and write down the remainders as you go.  When done, reverse the list of remainders to get the result.  Going from some other base to base 10 is done by computing the power at each position, multiplying it by that digit, and summing all the amounts. 
 
-Some new terms:  
+### Some new terms
+
+sequence
+: An enumerated collection of objects in which repetitions are allowed and order matters.
+
+arithmetic progression
+: A sequence of numbers such that the difference between one number and the next is a constant amount. For example, $`5, 7, 9, ...`$
+The difference from term to term above is called the common difference.  It is 2.
+
+
 
  
