@@ -14,3 +14,6 @@ Using (1), we can see that any digit _d_ is greater than or equal to zero and le
 Repeating this process gives us a list of remainders; if we reverse the list, we get the original number expressed in base-a.
 
 Note:  This works for going from decimal to another base, but not _vice versa_, unless you know how to divide in the other base.
+
+#### More Exercises
+I did each exercise in Ch 1, about ten in all, including ones suggested in the text.  I began using a small whiteboard as a substitute for the traditional blackboard.  That worked very well, and helped me save paper.  
