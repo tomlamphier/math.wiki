@@ -29,3 +29,6 @@ A mathematical statement that can either be true or false.
 $$A_1, A_2, A_3, \dots$$
 which together constitute the general proposition A.  Suppose that a) by some mathematical argument it is shown that if r is any integer and if the assertion $`A_r`$ is true, then the truth of assertion $`A_{r+1}`$ will follow, and b) The first proposition $`A_1`$ is known to be true, then all of the propositions in the sequence must be true, and A is proved.
 
+### In Other Words
+>We shall not hesitate to accept this, just as we accept the simple rules of ordinary logic, as a basic principle of mathematical reasoning.  For we can establish the truth of every statement $`P_r`$, starting from the given assertion (base case) that $`A-1`$ is true, and proceeding by repeated use of the induction step to establish the truth of $`A-2, A_3, A_4`$, and so on until we reach the statement $`A_n`$. The principle of mathematical induction thus rests on the fact that after any integer r, there is a next, r + 1, and that any desired integer may be reached by a finite number of such steps, starting from the integer 1.
+
