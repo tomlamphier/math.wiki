@@ -32,3 +32,27 @@ which together constitute the general proposition A.  Suppose that a) by some ma
 ### In Other Words
 >We shall not hesitate to accept this, just as we accept the simple rules of ordinary logic, as a basic principle of mathematical reasoning.  For we can establish the truth of every statement $`P_r`$, starting from the given assertion (base case) that $`A_1`$ is true, and proceeding by repeated use of the induction step to establish the truth of $`A_2, A_3, A_4`$, and so on until we reach the statement $`A_n`$. The principle of mathematical induction thus rests on the fact that after any integer r, there is a next, r + 1, and that any desired integer may be reached by a finite number of such steps, starting from the integer 1.
 
+Note: In an induction proof, the part where you assume that your propositions are true up to a certain point is called the induction hypothesis.  The part where you prove the next step is called the induction step.  
+
+The author proceeds to apply the inductive proof to several mathematical statements.
+
+1.  Sum of an arithmetic progression
+
+Let $`P_n = a, a+d, a+2d, a+3d, + \dots + a+nd`$ represent the sum of an arithmetic progression with _a_ as the first element and _d_ as the common difference.  
+$$P_n = \frac{(n + 1)(2a + nd)}{2}$$
+
+He also shows how you could derive the same formula without induction by simple algebra.
+
+2.  Sum of a geometric progression 
+
+Let $`G_r = a + ar + ar^2 + ar^3 + \dots + ar^n`$
+
+Then `$G_r = \frac{1-r^{n+1}}{1-r}`$
+
+Again, he shows how you could prove it without induction.  
+
+3.  Sum of the first n squares
+
+$$\sum_{i=0}^{n} i^2. = \frac{1}{6}n(n+1)(2n + 1)$$
+
+4.  The inequality $`(1 + p)^n \gteq 1 + np  \text{where} p > -1  and n \in \textbb{N}`$
