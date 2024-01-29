@@ -8,5 +8,6 @@ This is a very challenging textbook from Professor Sokolowski's math class of 19
 * [January, 2024](./Courant-Jan24)
 
 ### Chapter Notes
+*. [Chapter 1 - Natural Numbers](./Courant-Chapter-1)
 
 
