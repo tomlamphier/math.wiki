@@ -55,4 +55,4 @@ Again, he shows how you could prove it without induction.
 
 $$\sum_{i=0}^{n} i^2. = \frac{1}{6}n(n+1)(2n + 1)$$
 
-4.  The inequality $`(1 + p)^n \gteq 1 + np  \text{where} p > -1  and n \in \textbb{N}`$
+4.  The inequality $`(1 + p)^n \ge 1 + np  \text{where} p > -1  and n \in \mathbb{N}`$
