@@ -47,7 +47,7 @@ He also shows how you could derive the same formula without induction by simple 
 
 Let $`G_r = a + ar + ar^2 + ar^3 + \dots + ar^n`$
 
-Then `$G_r = \frac{1-r^{n+1}}{1-r}`$
+Then `$G_r = \frac{a}{1-r}`$
 
 Again, he shows how you could prove it without induction.  
 
@@ -55,4 +55,4 @@ Again, he shows how you could prove it without induction.
 
 $$\sum_{i=0}^{n} i^2. = \frac{1}{6}n(n+1)(2n + 1)$$
 
-4.  The inequality $`(1 + p)^n \ge 1 + np  \text{where} p > -1  and n \in \mathbb{N}`$
+4.  The inequality $`(1 + p)^n \ge 1 + np  \text{ where } p > -1  \text{ and } n \in \mathbb{N}`$
