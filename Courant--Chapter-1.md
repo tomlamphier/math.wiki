@@ -47,7 +47,7 @@ He also shows how you could derive the same formula without induction by simple 
 
 Let $`G_r = a + ar + ar^2 + ar^3 + \dots + ar^n`$
 
-Then `$G_r = \frac{a}{1-r}`$
+Then $`G_n = `$
 
 Again, he shows how you could prove it without induction.  
 
