@@ -56,3 +56,10 @@ Again, he shows how you could prove it without induction.
 $$\sum_{i=0}^{n} i^2. = \frac{1}{6}n(n+1)(2n + 1)$$
 
 4.  The inequality $`(1 + p)^n \ge 1 + np  \text{ where } p > -1  \text{ and } n \in \mathbb{N}`$
+
+### Binomial Theorem
+A binomial is the algebraic sum or difference of two variables, e.g. (a + b) or (a - b).  If you raise a binomial to a power $`n \in \mathbb{n}`$ and write it in expanded form, you see a pattern in the coefficients. This pattern is defined by Pascal's Triangle.  Pascal's Triangle is an arrangement of numbers where the first row has two 1's.  The next row has three numbers arranged so that the middle one is under the two 1's above and is equal to their sum.  The edge numbers on either side are 1's.  You can keep adding rows so that the edges are 1's and the internal numbers are the sum of the numbers above to the immediate left and right.  
+
+The nth row represents the coefficients for the nth power of the binomial.  We can use $`C_i^n`$ to denote the ith coefficient from the left (zero based) of row n.  There is a formula to derive this coefficient:
+$$C_i^n = \frac{n!}{(n-i)!1!}$$
+
