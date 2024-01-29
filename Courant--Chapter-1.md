@@ -21,4 +21,11 @@ The difference from term to term above is called the common difference.  It is 2
 **harmonic progression**
 > A progression formed by taking the reciprocals of an arithmetic progression. Example: $`\frac{1}{a}, \frac{1}{a+d}, \frac{1}{a+2d}, \frac{1}{a+3d}, \dots`$
 
- 
+**proposition**
+A mathematical statement that can either be true or false.
+
+### Courant's Definition of Inductive Proof
+>Let us suppose that we want to establish a whole infinite sequence of mathematical propositions
+$$A_1, A_2, A_3, \dots$$
+which together constitute the general proposition A.  Suppose that a) by some mathematical argument it is shown that if r is any integer and if the assertion $`A_r`$ is true, then the truth of assertion $`A_{r+1}`$ will follow, and b) The first proposition $`A_1`$ is known to be true, then all of the propositions in the sequence must be true, and A is proved.
+
