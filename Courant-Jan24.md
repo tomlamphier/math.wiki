@@ -17,3 +17,5 @@ Note:  This works for going from decimal to another base, but not _vice versa_, 
 
 #### More Exercises
 I did each exercise in Ch 1, about ten in all, including ones suggested in the text.  I began using a small whiteboard as a substitute for the traditional blackboard.  That worked very well, and helped me save paper.  
+
+I also started taking notes on slips of paper as soon as I finished each section.  This helped me reinforce the content in my mind while also serving as a source for when I write up my chapter notes in my wiki.  Worked very well for the first chapter.  
