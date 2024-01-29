@@ -18,5 +18,7 @@ The difference from term to term above is called the common difference.  It is 2
 **geometric progression**
 >A sequence of non-zero numbers where each term after the first is obtained by multiplying the previous term by a constant non-zero number called the common ratio. Example: $`a, ar, ar^2, ar^3, \dots`$.
 
+**harmonic progression**
+> A progression formed by taking the reciprocals of an arithmetic progression. Example: $`\frac{1}{a}, \frac{1}{a+d}, \frac{1}{a+2d}, \frac{1}{a+3d}, \dots`$
 
  
