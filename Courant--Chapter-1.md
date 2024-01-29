@@ -63,10 +63,10 @@ A binomial is the algebraic sum or difference of two variables, e.g. (a + b) or 
 The nth row represents the coefficients for the nth power of the binomial.  We can use $`C_i^n`$ to denote the ith coefficient from the left (zero based) of row n.  There is a formula to derive this coefficient:
 $$C_i^n = \frac{n!}{(n-i)!1!}$$
 
-This is familiar to me as the formula for $`nCr`$ the combination of pick r items from a set of n where order doesn't matter.  After some thought, I realized that each row represents a unique, once only, option and the index keeps tabs on how many times you went to the right or the left.  Thus $`C_2^4`$ means that there are that many ways to traverse the triangle to get $`a^2b^2`, namely 6.
+This is familiar to me as the formula for $`nCr`$ the combination of pick r items from a set of n where order doesn't matter.  After some thought, I realized that each row represents a unique, once only, option and the index keeps tabs on how many times you went to the right or the left.  Thus $`C_2^4`$ means that there are that many ways to traverse the triangle to get $`a^2b^2`$, namely 6.
 
 By the triangle, we know 
-$$C_0^n = C_n^n$$
+$$C_0^n = C_n^n = 1$$
 and $$C_i^n = C_{i-1}^{n-1} + C_i^{n-1}$$
 
 I used induction to prove $$C_i^n = \frac{n!}{(n-i)!1!}$$.
