@@ -2,7 +2,7 @@
 
 This theorem states that every number in $`\mathbb{N}`$ > 2 has a unique prime decomposition, except for the ordering of the primes.
 
-**Proof**
+**Proof:**
 Assume that there are numbers with more than one distinct prime decomposition. Let m be the smallest such number.
 $$m = p_1p_2p_3\dots p_r = q_1q_2q_3\dots q_s
 $$
