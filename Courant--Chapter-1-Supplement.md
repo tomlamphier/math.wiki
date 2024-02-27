@@ -11,3 +11,9 @@ $`p_1`$ can't be equal to $`q_1`$, otherwise we could divide thru by $`p_1`$ and
 
 Since $`p_1 \neq q_1`$, one must be smaller, say $`p_1`$ (If it were the reverse, our logic below could still be applied.) Let $$\enclose{circle}{1} \ \ \   m' = m - (p_1q_2q_3\dots q_s)
 $$
+Substituting for m, we can write
+$$\enclose{circle}{2} \ \ \ m' = (p_1p_2p_3\dots p_r) - (p_1q_2q_3\dots q_s) = p_1(p_2p_3\dots - q_2q_3\dots q_s)
+$$
+and 
+$$\enclose{circle}{3} \ \ \ 
+$$
