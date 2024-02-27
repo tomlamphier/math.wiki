@@ -30,3 +30,9 @@ But then $`p_1`$ would be a factor of $`q_1`$, which is impossible because $`q_1
 If prime *p* is a factor of product *ab*, then *p* must be a factor of either *a* or *b*.
 
 Why? If *p* is not a factor of *a* or *b*, then the product *ab*'s prime decomposition does not contain *p*.  But $`ab = ph \text{ for some } h`$ because *p* is a factor of *ab*.  This would mean that *ab* has more than one prime decomposition, which is impossible.
+
+### Distribution of Primes
+
+Is there any way to tell how dense prime numbers are, i.e. the expected number of primes for a given range of $`\mathbb{N}`$ ? If we denote the number of primes up to n by $`A_n`$, density is $`\frac{A_n}{n}`$, the probability of picking a prime at random from 1 to *n*. 
+
+Gauss conjectured that this is related to ln(), the natural log function.
