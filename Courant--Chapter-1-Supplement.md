@@ -17,7 +17,7 @@ $$
 and 
 $$\enclose{circle}{3} \ \ \ m' = (q_1q_2q_3\dots q_s) - (p_1q_2q_3\dots q_s) = (q_1 - p_1)(q_2q_3\dots q_s)
 $$
-Since $`p_1 < q_1`$, from \enclose{circle}{3}`$ m' is a positive integer, and m' is smaller than m, so the prime decomposition of m' must be unique.  
+Since $`p_1 < q_1`$, from $`\enclose{circle}{3}`$ m' is a positive integer, and m' is smaller than m, so the prime decomposition of m' must be unique.  
 
 From $`\enclose{circle}{2}`$ it follows that $`p_1`$ is a factor of m'. so from $`\enclose{circle}{3}` \ p_1 `$ must be a factor of $`(q_1 - p_1)`$ or `$(q_2q_3\dots q_s`$. $`p_1`$ is smaller than all the *q's*, so it would have to be a factor of $`(q_1 - p_1)`$. 
 $$q_1 - p_1 = p_1h \text{for some integer h}
