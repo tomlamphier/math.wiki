@@ -33,6 +33,6 @@ Why? If *p* is not a factor of *a* or *b*, then the product *ab*'s prime decompo
 
 ### Distribution of Primes
 
-Is there any way to tell how dense prime numbers are, i.e. the expected number of primes for a given range of $`\mathbb{N}`$ ? If we denote the number of primes up to n by $`A_n`$, density is $`\frac{A_n}{n}`$, the probability of picking a prime at random from 1 to *n*. 
+Is there any way to tell how dense prime numbers are, *i.e.* the expected number of primes for a given range of $`\mathbb{N}`$ ? If we denote the number of primes up to n by $`A_n`$, density is $`\frac{A_n}{n}`$, the probability of picking a prime at random from 1 to *n*. 
 
 Gauss conjectured that this is related to ln(), the natural log function.
