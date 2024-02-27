@@ -9,6 +9,7 @@ This is a very challenging textbook from Professor Sokolowski's math class of 19
 
 ### Chapter Notes
 *. [Chapter 1 - Natural Numbers](./Courant--Chapter-1)
+
 *. [Chapter 1 Supplemental Topics](./Courant-Chapter-1-Supplemental)
 
 
