@@ -37,6 +37,6 @@ Is there any way to tell how dense prime numbers are, *i.e.* the expected number
 
 Gauss conjectured that this is related to ln(), the natural log function.  If you graph *xy = 1*, you get a hyperbolic curve, and the area under the curve from 1 to *n* is *ln(n)*. 
 
-![ln function](https://github.com/tomlamphier/math/assets/14303696/d2ad62a4-6466-4f23-85f4-9b8eff7d456a)
+![ln function](https://github.com/tomlamphier/math/assets/14303696/c42a0ca7-a1d8-49d4-8f02-f817b5595a49)
 
 Gauss believed that $`\frac{A_n}{n} \sim \frac{1}{ln(x)}`$ It took 100 years for a proof to be done, and another 75 for simplifications. The proof is too advanced for college-level math. 
