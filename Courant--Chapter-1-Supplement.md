@@ -38,6 +38,8 @@ Is there any way to tell how dense prime numbers are, *i.e.* the expected number
 Gauss conjectured that this is related to ln(), the natural log function.  If you graph *xy = 1*, you get a hyperbolic curve, and the area under the curve from 1 to *n* is *ln(n)*. 
 $$\text{and } q_1 = p_1(1 + h)
 $$
+$$\enclose{circle}{aaa}
+$$
 
 $$\enclose{circle}{aaa}
 \begin{figure}[h]
