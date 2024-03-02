@@ -57,13 +57,12 @@ A circle can be used to show the properties of congruencies.
 
 Certain laws of algebra work for congruencies:
 
->|No.|Rule                     |Comments|
->|---|:------------------------|:-------|
->|1. |$`a \cong a`$            |identity|
->|2. | | |
->|3. | | |
->|4. | | |
->|5. | | |
->|6. | | |
->| | | |
->| | | |
+>>|No.|Rule                     |Comments|
+>>|---|:------------------------|:-------|
+>>|1. |$`a \cong a`$            |identity|
+>>|2. |if *a* $`\cong`$ *b* (mod d) then *b* $`\cong`$ *a* (mod d) |commutative  |
+>>|3. |if *a* $`\cong`$ *b* (mod d) and *b* $`\cong`$ *c* then *a* $`\cong`$ *c*   |transitive  |
+>>|4. |*a* + *b* $`\cong`$ *a'* + *b'*  |*a* $`\cong`$ *a'* and *b* $`\cong`$ *b'* |
+>>|5. |*a* - *b* $`\cong`$ *a'* - *b* | |
+>>|6. |*ab* $`\cong`$ *a'b'* | |
+
