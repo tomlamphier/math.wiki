@@ -42,8 +42,6 @@ Gauss conjectured that this is related to ln(), the natural log function.  If yo
 width="300">
 </p>
 
-![ln function](https://github.com/tomlamphier/math/assets/14303696/c42a0ca7-a1d8-49d4-8f02-f817b5595a49)
-
 Gauss believed that $`\frac{A_n}{n} \sim \frac{1}{ln(x)}`$ It took 100 years for a proof to be done, and another 75 for simplifications. The proof is too advanced for college-level math. 
 
 ### Congruences
@@ -56,3 +54,16 @@ A circle can be used to show the properties of congruencies.
 <p align="center">
 <img src="https://github.com/tomlamphier/math/assets/14303696/64258a97-567a-483b-ad2e-fff606e50637" width="200">
 </p>
+
+Certain laws of algebra work for congruencies:
+
+|No.|Rule                     |Comments|
+|---|:------------------------|:-------|
+|1. |$`a \cong a`$            |identity|
+|2. | | |
+|3. | | |
+|4. | | |
+|5. | | |
+|6. | | |
+| | | |
+| | | |
