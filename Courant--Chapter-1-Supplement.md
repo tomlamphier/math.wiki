@@ -43,4 +43,6 @@ Gauss believed that $`\frac{A_n}{n} \sim \frac{1}{ln(x)}`$ It took 100 years for
 
 ### Congruences
 Two integers *a* and *b* are congruent modulo *d* if they have the same remainder when divided by *d*. Given *a = 3*, *b = 8*, and *d = 5*,
-$$a \cong b \cong 3 (mod d)$$
+$$a \cong b \cong 3 \text{(mod d) Note: Courant uses three stacked lines as the congruence symbol}$$
+The % operator is used for taking the remainder of division by *d*:
+$$a % d = 3$$
