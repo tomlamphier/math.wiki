@@ -68,4 +68,5 @@ Certain laws of algebra work for congruencies:
 |6. | | |
 | | | |
 | | | |
-<\p>
+
+</p>
