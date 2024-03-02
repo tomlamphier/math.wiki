@@ -66,3 +66,15 @@ Certain laws of algebra work for congruencies:
 >>|5. |*a* - *b* $`\cong`$ *a'* - *b* | |
 >>|6. |*ab* $`\cong`$ *a'b'* | |
 
+Note:  Adding (mod d) is unnecessary if known from the context.
+
+I use  the *Mod* app on my cellphone when I have to do a lot of modulus calculations.  Sometimes it's convenient to restate a mod as it's negative equivalent, for example, $`22 \cong -1 \text{ mod 23}`$
+The conversion is *d* - the number. 
+
+$$-5 \cong 2 \text{ (mod 7) | 7 - 5 = 2  
+
+### Fermat's Theorem
+
+If *p* is any prime that does not divide integer a, then 
+$$a<{p-1} \cong 1
+$$ 
