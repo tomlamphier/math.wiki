@@ -48,4 +48,7 @@ The % operator is used for taking the remainder of division by *d*:
 *a % d = 3*
 
 A circle can be used to show the properties of congruencies. 
+<center>
+<img src="https://github.com/tomlamphier/math/assets/14303696/64258a97-567a-483b-ad2e-fff606e50637" width="200" height="200">
+</center>
 ![Modulo Circle](https://github.com/tomlamphier/math/assets/14303696/64258a97-567a-483b-ad2e-fff606e50637)
