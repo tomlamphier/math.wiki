@@ -57,6 +57,7 @@ A circle can be used to show the properties of congruencies.
 
 Certain laws of algebra work for congruencies:
 
+<p align="center">
 |No.|Rule                     |Comments|
 |---|:------------------------|:-------|
 |1. |$`a \cong a`$            |identity|
@@ -67,3 +68,4 @@ Certain laws of algebra work for congruencies:
 |6. | | |
 | | | |
 | | | |
+<\p>
