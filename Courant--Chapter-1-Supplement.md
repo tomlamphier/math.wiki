@@ -65,6 +65,8 @@ Certain laws of algebra work for congruencies:
 >>|4. |*a* + *b* $`\cong`$ *a'* + *b'*  |*a* $`\cong`$ *a'* and *b* $`\cong`$ *b'* |
 >>|5. |*a* - *b* $`\cong`$ *a'* - *b* | |
 >>|6. |*ab* $`\cong`$ *a'b'* | |
+>>|7. |if *ab* $`\cong`$ *ac* and *a* not $`\cong`$ 0 then *b* $`\cong`$ *c*|cancellation rule|
+>>|8. |*ab* $`\cong`$ $`\cong`$ iff *a* $`\cong`$ 0 or *b* $`\cong`$ 0|only for prime modulus| 
 
 Note:  Adding (mod d) is unnecessary if known from the context.
 
