@@ -83,7 +83,7 @@ $$\text{Let } m_1=a, m_2=2a, m_3=3a \dots m_{p-1}=(p-1)a\text{.}$$
 No two of the m's are congruent. If 
 $$m_r \cong m_s \text{ for some pair, }$$
 $$m_s - m_r = (s - r)a \text{ which is congruent to zero and thus divisible by p}$$
-$$\text{so either } (s - r} or a \text{ is divisible by } p$$
+$$\text{so either } (s - r) or a \text{ is divisible by } p$$
 Can't be (s - r) because it is < p
 Can't be a, because our initial condition is that *p* does not divide *a*.
 
