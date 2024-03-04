@@ -83,7 +83,15 @@ $$\text{Let } m_1=a, m_2=2a, m_3=3a \dots m_{p-1}=(p-1)a\text{.}$$
 No two of the m's are congruent. If 
 $$m_r \cong m_s \text{ for some pair, }$$
 $$m_s - m_r = (s - r)a \text{ which is congruent to zero and thus divisible by p}$$
-$$\text{so either } (s - r) or a \text{ is divisible by } p$$
+$$\text{so either } (s - r) \text{ or } a \text{ is divisible by } p$$
 Can't be (s - r) because it is < p
 Can't be a, because our initial condition is that *p* does not divide *a*.
+
+The m's can be arranged so that exactly one m will be congruent to one of 1, 2, 3, ... p-1. This is
+so because we have p-1 m's, none congruent to another and p-1 pigeon holes to put them.  
+
+$$m_1,m_2,m_3,\dots m_{p-1} \cong 1.2.3\dots (p-1)$$
+$$1.2.3\dots (p-1)a^{p-1} \cong 1.2.3\dots (p-1) \text{ rewriting the LHS}$$
+$$a^{p-1} \cong 1 \text{ applying cancellation rule}$$ 
+$`\square`$
 
