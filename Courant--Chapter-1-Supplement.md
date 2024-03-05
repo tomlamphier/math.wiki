@@ -104,7 +104,7 @@ $$a^{p -1} -1 = a^{2p'} -1 \cong 0$$
 $$(a^{p'} - 1)(a^{p'} + 1) \cong 0$$
 hence either $`(a^{p'} - 1) \cong 0 `$ or $`(a^{p'} + 1) \cong 0`$
 so either $`a^{p'} \cong -1`$ or $`a^{p'} \cong 1`$  
-$`a^{(p-1/2)}`$ is another way of writing `$a^{p'}.
+$`a^{(p-1)/2}`$ is another way of writing $`a^{p'}`$.
 
 The *a's* that have the property $`a^{(p - 1)/2} \cong 1`$ are called quadratic residuals of *p*. 
 Conversely, those that do not are quadratic non-residuals.  How do we know if a given *a* is a QR?
