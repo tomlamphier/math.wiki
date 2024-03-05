@@ -118,10 +118,5 @@ We only need 0..p-1 because the pattern repeats.
 
 Which *a's* are congruent to the above list? a = 1, 2, 4, thus these are QR. Values 3, 5, 6 are not QR. 
 
-
-
-
-
-We claim that for a given p > 2, the number of QR *a's* equals the number of non-QR's. Note that it works out for p = 7, above.
-
-To prove this assertion, we observe that the *x's* can be paired $`x^2 \cong (p - x)^2`$. Note that $`(p - x) \cong -x`$ so the squares are equal. 
+The number of QR *a's* equals the number of non-QR's. Note that it works out for p = 7, above.
+To prove this assertion, we observe that the *x's* can be paired $`x^2 \cong (p - x)^2`$. Note that $`(p - x) \cong -x`$ so the squares are equal. So half at most of the numbers 1..p - 1 can represent QR's.  And the range 1..(p - 1)/2 is unique, so exactly half the *a's* map to the range 1..(p - 1)/2. 
