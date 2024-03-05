@@ -101,8 +101,10 @@ $`\square`$
 Building on Fermat, we can observe that sometimes an exponent *e* other than *p - 1* will give us $`a^e \cong 1`$. If we choose any *p* > 2, we will have an odd prime which can be expressed as 
 $`p = 2p' + 1`$. We can show
 $$a^{p -1} -1 = a^{2p'} -1 \cong 0$$
-bbb
 $$(a^{p'} - 1)(a^{p'} + 1) \cong 0$$
-aaa
 hence either $`(a^{p'} - 1) \cong 0 `$ or $`(a^{p'} + 1) \cong 0`$
 so either $`a^{p'} \cong -1`$ or $`a^{p'} \cong 1`$  
+$`a^{(p-1/2)`$ is another way of writing `$a^{p'}.
+
+The *a's* that have the property $`a{(p - 1)/2} \cong 1`$ are called quadratic residuals of *p*. Conversely, those that do not are quadratic non-residuals.  How do we know if a given *a* is a QR?
+It turns out that if $`a \cong x^2`$ for some *x*, then *a* is QR.  We can illustrate this with *p = 7*.  
