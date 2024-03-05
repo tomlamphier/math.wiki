@@ -108,10 +108,20 @@ $`a^{(p-1)/2}`$ is another way of writing $`a^{p'}`$.
 
 The *a's* that have the property $`a^{(p - 1)/2} \cong 1`$ are called quadratic residuals of *p*. 
 Conversely, those that do not are quadratic non-residuals.  How do we know if a given *a* is a QR?
-It turns out that if $`a \cong x^2`$ for some *x*, then *a* is QR.  We can illustrate this with *p = 7*.  
+It turns out that if $`a \cong x^2`$ for some *x*, then *a* is QR.  
+
+Spose $`a \cong x^2`$ for some number *x*. Then $`a^{(p - 1)/2} \cong x^{p - 1} \cong 1`$
+
+We can illustrate this with *p = 7*.  
 $$0^2 \cong 0, 1^2 \cong 1, 2^2 \cong 4, 3^2 \cong 2, 4^2 \cong 2, 5^2 \cong 4, 6^2 \cong 1$$
 We only need 0..p-1 because the pattern repeats.
 
-Which *a's* are congruent to the above list? a = 1, 2, 4, thus these are QR. Values 3, 5, 6 are not QR. We claim that for a given p > 2, the number of QR *a's* equals the number of non-QR's. Note that it works out for p = 7, above.
+Which *a's* are congruent to the above list? a = 1, 2, 4, thus these are QR. Values 3, 5, 6 are not QR. 
+
+
+
+
+
+We claim that for a given p > 2, the number of QR *a's* equals the number of non-QR's. Note that it works out for p = 7, above.
 
 To prove this assertion, we observe that the *x's* can be paired $`x^2 \cong (p - x)^2`$. Note that $`(p - x) \cong -x`$ so the squares are equal. 
