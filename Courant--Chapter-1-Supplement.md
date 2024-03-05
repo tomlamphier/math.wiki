@@ -96,3 +96,11 @@ $$1.2.3\dots (p-1)a^{p-1} \cong 1.2.3\dots (p-1) \text{ rewriting the LHS}$$
 $$a^{p-1} \cong 1 \text{ applying cancellation rule}$$ 
 $`\square`$
 
+### Quadratic Residuals
+
+Building on Fermat, we can observe that sometimes an exponent *e* other than *p - 1* will give us $`a^e \cong 1`$. If we choose any *p* > 2, we will have an odd prime which can be expressed as 
+$`p = 2p' + 1`$. We can show
+$$a^{p -1} -1 = a^{2p'} -1 \cong 0$$
+$$(a^{p`} - 1)(a^{p'} + 1) \cong 0$$
+hence either $`(a^{p'} - 1) \cong 0 `$ or $`(a^{p'} + 1) \cong 0$$
+so either $`a^{p'} \cong -1`$ or $`a^{p'} \cong 1`$  
