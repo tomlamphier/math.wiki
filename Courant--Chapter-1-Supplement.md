@@ -102,7 +102,7 @@ Building on Fermat, we can observe that sometimes an exponent *e* other than *p 
 $`p = 2p' + 1`$. We can show
 $$a^{p -1} -1 = a^{2p'} -1 \cong 0$$
 bbb
-$$(a^{p`} - 1)(a^{p'} + 1) \cong 0$$
+$$(a^{p'} - 1)(a^{p'} + 1) \cong 0$$
 aaa
 hence either $`(a^{p'} - 1) \cong 0 `$ or $`(a^{p'} + 1) \cong 0`$
 so either $`a^{p'} \cong -1`$ or $`a^{p'} \cong 1`$  
