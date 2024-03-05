@@ -106,5 +106,7 @@ hence either $`(a^{p'} - 1) \cong 0 `$ or $`(a^{p'} + 1) \cong 0`$
 so either $`a^{p'} \cong -1`$ or $`a^{p'} \cong 1`$  
 $`a^{(p-1/2)`$ is another way of writing `$a^{p'}.
 
-The *a's* that have the property $`a{(p - 1)/2} \cong 1`$ are called quadratic residuals of *p*. Conversely, those that do not are quadratic non-residuals.  How do we know if a given *a* is a QR?
+The *a's* that have the property $`a{(p - 1)/2} \cong 1`$ are called quadratic residuals of *p*. 
+aaa
+Conversely, those that do not are quadratic non-residuals.  How do we know if a given *a* is a QR?
 It turns out that if $`a \cong x^2`$ for some *x*, then *a* is QR.  We can illustrate this with *p = 7*.  
