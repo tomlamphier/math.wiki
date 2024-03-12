@@ -6,6 +6,7 @@ This is a very challenging textbook from Professor Sokolowski's math class of 19
 
 ### Exercises
 * [January, 2024](./Courant-Jan24)
+* [March, 2024](./Courant-Mar24)
 
 ### Chapter Notes
 *. [Chapter 1 - Natural Numbers](./Courant--Chapter-1)
