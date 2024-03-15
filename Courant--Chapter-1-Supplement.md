@@ -124,7 +124,7 @@ To prove this assertion, we observe that the *x's* can be paired $`x^2 \cong (p 
 ### Pythagorean Number Triples
 A Pythagorean number triple is (a, b, c) where a, b, and c are integers that correspond to the sides of a right triangle, so $`a^2 + b^2 = c^2`$.  (3, 4, 5) is an example.  Courant uses some interesting algebra to state a, b, and c in terms of integers u and v, such that
 *  $`a = v^2 - u^2`$
-*. $`b = 2uv`$`$
-*. $`c = u^2 _ v^2`$
+* $`b = 2uv`$
+* $`c = u^2 _ v^2`$
 
-where *v* > *u*, *u* and *v* are not both odd, and *u* and *v* are coprime. 
+where *v* > *u*, *u* and *v* are not both odd, and *u* and *v* are coprime. Note: Squaring the RHS of the first two formulas and adding them gives you the square of the third RHS.
