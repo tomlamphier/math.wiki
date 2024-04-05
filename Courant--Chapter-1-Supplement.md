@@ -135,3 +135,20 @@ $$d = (a, b) \text{ d is the GCD of a and b.}$$
 The basis of the EA is a property where
 $$d = (a, b) = (b, r) \text{ where r is the remainder after dividing b into a.}$$
 This is a repeatable step which can be done until you have $`(r_n, 0)`$. At this point, $`r_n`$ is the GCD we're looking for. The remainders are always decreasing by at least one, hence we must arrive at a stopping point.   
+
+A byproduct of the EA is a way of calculating coefficients *k* and *l*, non-zero integers such that $`d = ka + lb`$. This is done by calculating intermediate *k* and *l* values for each step of the EA using results from prior steps. When you get to the last positive remainder, you have the final *k* and *l* values. 
+
+An example is to find *k* and *l* for (61, 24). After 4 steps, you have 
+$$1 = -11(61) + (28)(42)$$
+I had a lot of trouble doing the EA on paper, as I kept making calc errors.  I finally learned to verify each step before going on to the next. That way my errors were at least contained.
+
+Courant says that the above k&l property is very important.  One use he covers in the book is proving the Fundamental Theorem of Arithmetic (All integers > 1 have a unique prime decomposition.). First we  prove a lemma, if prime *p* divides product *ab*, *p* must divide either *a* or *b*.
+
+Let's assume that *p* divides product *ab* and that *p* does not divide *a*. The GCD (*a*, *p*) is 1.
+And from the k&l property, 
+$$1 = ka + lp \text{ for some k and l}$$
+$$b = kab + lpb \text{ multiply by b}$$
+$$b = pr + lpb \text{ replace kab by pr, since p divides ab}
+$$b = p(r + lb) \text{ so p does divide b}
+
+
