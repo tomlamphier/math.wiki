@@ -148,7 +148,7 @@ Let's assume that *p* divides product *ab* and that *p* does not divide *a*. The
 And from the k&l property, 
 $$1 = ka + lp \text{ for some k and l}$$
 $$b = kab + lpb \text{ multiply by b}$$
-$$b = pr + lpb \text{ replace kab by pr, since p divides ab}
-$$b = p(r + lb) \text{ so p does divide b}
+$$b = pr + lpb \text{ replace kab by pr, since p divides ab}$$
+$$b = p(r + lb) \text{ so p does divide b}$$
 
 
