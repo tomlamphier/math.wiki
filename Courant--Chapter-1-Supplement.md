@@ -152,6 +152,6 @@ $$b = pr + lpb \text{ replace kab by pr, since p divides ab}$$
 $$b = p(r + lb) \text{ so p does divide b}$$
 
 Now we proceed to the FTA. Assume we have a number *a* that has more than one unique prime decomposition. 
-$$\enclose{circle}{1} a = p_1p_2\dots p_r = q_1q_2\dots q_s$$
-if $`p_1`$ is a prime factor of *a*, then by the above lemma it must divide one of the prime factors of *a*, hence $`p_1`$ equals at least some `$q_i`. We now factor out $`p_1`$ from both decompositions in (1).  Now we repeat the same procedure until we are left with 1 on the *p* side.  The *q* side must also be 1 because all the *q's* are greater than one, so there couldn't be any left.  The two prime decompositions are thus the same, contradicting the assertion that they were different. 
+$$\enclose{circle}{1} \ \ \ a = p_1p_2\dots p_r = q_1q_2\dots q_s$$
+if $`p_1`$ is a prime factor of *a*, then by the above lemma it must divide one of the prime factors of *a*, hence $`p_1`$ equals at least some `$q_i`$. We now factor out $`p_1`$ from both decompositions in (1).  Now we repeat the same procedure until we are left with 1 on the *p* side.  The *q* side must also be 1 because all the *q's* are greater than one, so there couldn't be any left.  The two prime decompositions are thus the same, contradicting the assertion that they were different. 
 $$\square$$  
