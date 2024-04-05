@@ -128,3 +128,10 @@ A Pythagorean number triple is (a, b, c) where a, b, and c are integers that cor
 * $`c = u^2 + v^2`$
 
 where *v* > *u*, *u* and *v* are not both odd, and *u* and *v* are coprime. Note: Squaring the RHS of the first two formulas and adding them gives you the square of the third RHS.
+
+### The Euclidean Algorithm
+The Euclidean Algorithm is a way to find the greatest common denominator of two integers, not both zero. 
+$$d = (a, b) \text{ d is the GCD of a and b.}$$
+The basis of the EA is a property where
+$$d = (a, b) = (b, r) \text{ where r is the remainder after dividing b into a.}$$
+This is a repeatable step which can be done until you have $`(r_n, 0)`$. At this point, $`r_n`$ is the GCD we're looking for. The remainders are always decreasing by at least one, hence we must arrive at a stopping point.   
