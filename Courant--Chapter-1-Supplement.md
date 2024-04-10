@@ -164,3 +164,6 @@ where the *a's* are positive integers. It turns out that the *a's* are the q coe
 A Diophantine equation is an algebraic equation in one or more unknowns with integer coefficients for which integer solutions are sought. Example: $`ax + by = c`$. If $`c = (a, b)`$ then we can find *k* and *l* using the EA so that $`x = k, y = l`$ is a solution. And we can show that multiples of *c* will work similarly.  Conversely, the equation has no solution if *c* is not the GCD of *a* and *b* or a multiple thereof.
 
 So we can find a solution iff $`c = r(a, b)`$.  Can we find all the solutions? Let $`x^* = k, y^* = l`$. And $`x', y'`$ be another solution. 
+$$\enclose{circle}{1} \ \ \ ax' + by' = c$$
+$$\enclose{circle}{2} \ \ \ ax^* + by^* = c$$
+$$\enclose{circle}{3} \ \ \ ax + by = 0 \text{ after subtracting (2) from (1), and now x = x' - $`x^*`$ and y = y' - $`y^*`$}
