@@ -157,6 +157,6 @@ if $`p_1`$ is a prime factor of *a*, then by the above lemma it must divide one 
 $$\square$$  
 ### Continued Fractions
 A continued fraction is a rational number of the form
-$$a = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + \dots}}}$$
-$$\frac{1}{a_n}$$
+$$a = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{\dots}}}$$
+$$\text{+ }\frac{1}{a_n}$$
 where the *a's* are positive integers. It turns out that the *a's* are the q coefficients from the Euclidean Algorithm. You can verify this by doing the EA for a pair of integers, producing a corresponding continued fraction, and evaluating it.
