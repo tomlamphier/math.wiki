@@ -160,3 +160,7 @@ A continued fraction is a rational number of the form
 $$a = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{\dots}}}$$
 $$\text{+ }\frac{1}{a_n}$$
 where the *a's* are positive integers. It turns out that the *a's* are the q coefficients from the Euclidean Algorithm. You can verify this by doing the EA for a pair of integers, producing a corresponding continued fraction, and evaluating it.
+### Diophantine Equations
+A Diophantine equation is an algebraic equation in one or more unknowns with integer coefficients for which integer solutions are sought. Example: $`ax + by = c`$. If $`c = (a, b)`$ then we can find *k* and *l* using the EA so that $`x = k, y = l`$ is a solution. And we can show that multiples of *c* will work similarly.  Conversely, the equation has no solution if *c* is not the GCD of *a* and *b* or a multiple thereof.
+
+So we can find a solution iff $`c = r(a, b)`$.  Can we find all the solutions? Let $`x^* = k, y^* = l`$. And $`x', y'`$ be another solution. 
