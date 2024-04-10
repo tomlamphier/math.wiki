@@ -166,4 +166,5 @@ A Diophantine equation is an algebraic equation in one or more unknowns with int
 So we can find a solution iff $`c = r(a, b)`$.  Can we find all the solutions? Let $`x^* = k, y^* = l`$. And $`x', y'`$ be another solution. 
 $$\enclose{circle}{1} \ \ \ ax' + by' = c$$
 $$\enclose{circle}{2} \ \ \ ax^* + by^* = c$$
-$$\enclose{circle}{3} \ \ \ ax + by = 0 \text{ after subtracting (2) from (1), and now x = x' - $`x^*`$ and y = y' - $`y^*`$}
+$$\enclose{circle}{3} \ \ \ ax + by = 0 \text{ after subtracting (2) from (1)}$$
+Now x = x' - $`x^*`$ and y = y' - $`y^*`$
