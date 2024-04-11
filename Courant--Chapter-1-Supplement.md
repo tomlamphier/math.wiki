@@ -126,6 +126,10 @@ Function $`\phi ()`$ (phi) of a positive integer *n* is the number of relative p
 
 If we write a positive integer *n* as
 $$n = p_1^{\alpha_1},p_2^{\alpha_2} \dots p_r^{\alpha_r}$$
+then
+$$\phi (n) = n(1 - \frac{1}{p_1})(1 - ]frac{1}{p_2}) \dots (1 - \frac{1}{p_r})$$
+
+Interestingly, the alpha exponents fo not affect the calculation for phi.
 
 
 ### Pythagorean Number Triples
