@@ -125,7 +125,7 @@ To prove this assertion, we observe that the *x's* can be paired $`x^2 \cong (p 
 Function $`\phi ()`$ (phi) of a positive integer *n* is the number of relative primes numbers 1..*n*. Example: $`\phi (10) = 4 [1,3,5,7].`$
 
 If we write a positive integer *n* as
-$$n = p_1^{\alpha_1},p_2^{\alpha_2} \dots p_r^{\alpha_r} 
+$$n = p_1^{\alpha_1},p_2^{\alpha_2} \dots p_r^{\alpha_r}$$
 
 
 ### Pythagorean Number Triples
