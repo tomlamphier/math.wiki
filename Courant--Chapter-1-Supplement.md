@@ -122,12 +122,12 @@ The number of QR *a's* equals the number of non-QR's. Note that it works out for
 To prove this assertion, we observe that the *x's* can be paired $`x^2 \cong (p - x)^2`$. Note that $`(p - x) \cong -x`$ so the squares are equal. So half at most of the numbers 1..p - 1 can represent QR's.  And the range 1..(p - 1)/2 is unique, so exactly half the *a's* map to the range 1..(p - 1)/2. 
 
 ### Phi
-Function $`\phi ()`$ (phi) of a positive integer *n* is the number of relative primes numbers 1..*n*. Example: $`\phi (10) = 4 [1,3,5,7].`$
+Function $`\varphi ()`$ (phi) of a positive integer *n* is the number of relative primes numbers 1..*n*. Example: $`\varphi (10) = 4 \ \ \ [1,3,5,7].`$
 
 If we write a positive integer *n* as
-$$n = p_1^{\alpha_1},p_2^{\alpha_2} \dots p_r^{\alpha_r}$$
+$$n = p_1^{\alpha_1}p_2^{\alpha_2} \dots p_r^{\alpha_r}$$
 then
-$$\phi (n) = n(1 - \frac{1}{p_1})(1 - ]frac{1}{p_2}) \dots (1 - \frac{1}{p_r})$$
+$$\varphi (n) = n(1 - \frac{1}{p_1})(1 - \frac{1}{p_2}) \dots (1 - \frac{1}{p_r})$$
 
 Interestingly, the alpha exponents fo not affect the calculation for phi.
 
