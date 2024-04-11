@@ -168,3 +168,8 @@ $$\enclose{circle}{1} \ \ \ ax' + by' = c$$
 $$\enclose{circle}{2} \ \ \ ax^* + by^* = c$$
 $$\enclose{circle}{3} \ \ \ ax + by = 0 \text{ after subtracting (2) from (1)}$$
 Now x = x' - $`x^*`$ and y = y' - $`y^*`$
+
+Using some more algebra, we can find a general solution for $`ax + by = 0`$
+$$x = \frac{rb}{(a,b)}, y = \frac{-ra}{(a,b)} \text{ where r is a rational number}
+
+I tried to prove the above assertion, but got stuck.
