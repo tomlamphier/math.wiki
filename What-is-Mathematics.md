@@ -9,9 +9,8 @@ This is a very challenging textbook from Professor Sokolowski's math class of 19
 * [March, 2024](./Courant-Mar24)
 
 ### Chapter Notes
-*. [Chapter 1 - Natural Numbers](./Courant--Chapter-1)
-
-*. [Chapter 1 Supplemental Topics](./Courant--Chapter-1-Supplement)
-*. [Chapter 2 - The Number System of Mathematics](./Courant--Chapter-2)
+* [Chapter 1 - Natural Numbers](./Courant--Chapter-1)
+* [Chapter 1 Supplemental Topics](./Courant--Chapter-1-Supplement)
+* [Chapter 2 - The Number System of Mathematics](./Courant--Chapter-2)
 
 
