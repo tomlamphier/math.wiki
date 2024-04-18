@@ -17,6 +17,6 @@ $$\text{or}$$
 $$b = \frac{m}{n}a \text{ for integers m and n}$$
 In geometric terms, this means we are able to divide *a* into *n* equal parts and *m* of these is the length of *b*.
 
-The Pythagoreans discovered that some line segments are incommensurable, notably the diagonal of a square and one of its sides.  The author presents a simple proof by contradiction where $`\sqrt{2}`$ cannot be equal to a fraction $`\frac{m}{n}`$ where *m* and *n* are coprime.  
+The Pythagoreans discovered that some line segments are incommensurable, notably the diagonal of a square and one of its sides.  The author presents a simple proof by contradiction where $`\sqrt{2}`$ cannot be equal to a fraction $`\frac{m}{n}`$ where *m* and *n* are coprime. Both *m* and *n* have to be divisible by 2, which negates that they are coprime. 
 
   
