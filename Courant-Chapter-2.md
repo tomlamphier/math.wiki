@@ -12,7 +12,7 @@ The process of extending a mathematical concept with new definitions and operati
 I know what a number line is from my early school days.  Courant introduces it pretty much as the nuns taught me.  One thing he adds is each unit interval is divided into *n* points for each number *n*.  In this way any rational number *m/n* can be represented by selecting the right *n* and measuring along *m* subunits.
 
 *Commensurable* is a term that refers to comparing two line segments or non-zero numbers. If *a* and *b* are the lengths (or numbers), they are commensurable iff 
-$$b = ma \text{ for some integer m$$
+$$b = ma \text{ for some integer m}$$
 $$\text{or}$$
 $$b = \frac{m}{n}a \text{ for integers m and n}$$
 In geometric terms, this means we are able to divide *a* into *n* equal parts and *m* of these is the length of *b*.
