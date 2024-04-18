@@ -7,3 +7,16 @@ Number, as natural number, is too narrow a concept for practical and theoretical
 A number system that allows us to perform defined operations on its numbers and always get a result in the system is called a *field*.
 
 The process of extending a mathematical concept with new definitions and operations is called *generalization*.   
+
+### The Number Line
+I know what a number line is from my early school days.  Courant introduces it pretty much as the nuns taught me.  One thing he adds is each unit interval is divided into *n* points for each number *n*.  In this way any rational number *m/n* can be represented by selecting the right *n* and measuring along *m* subunits.
+
+*Commensurable* is a term that refers to comparing two line segments or non-zero numbers. If *a* and *b* are the lengths (or numbers), they are commensurable iff 
+$$b = ma \text{ for some integer m$$
+$$\text{or}$$
+$$b = \frac{m}{n}a \text{ for integers m and n}$$
+In geometric terms, this means we are able to divide *a* into *n* equal parts and *m* of these is the length of *b*.
+
+The Pythagoreans discovered that some line segments are incommensurable, notably the diagonal of a square and one of its sides.  The author presents a simple proof by contradiction where $`\sqrt{2}`$ cannot be equal to a fraction $`\frac{m}{n}`$ where *m* and *n* are coprime.  
+
+  
