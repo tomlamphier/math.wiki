@@ -36,7 +36,7 @@ Note: One strategy that is useful from time to time is to divide a problem state
 3.5.  Induction
 
 Induction is a specialized kind of proof that deals with repeating patterns with natural numbers.  A familiar example is:
-$$\sum_{i=1}^{n} n_i = \frac{n(n+1)}{2}$$
+$$\sum_{i=1}^{n} i = \frac{n(n+1)}{2}$$
 
 Logically, you create a chain of statements, each used to prove the next link in the chain.  You establish a base case (usually n = 1) and show:
 $$(\forall n \in \mathbb N) [(A(n) \Rightarrow A(n + 1)]$$
