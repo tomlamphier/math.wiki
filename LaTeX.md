@@ -1,1 +1,1 @@
-$\textsc{abc}$
+$\text{abc}$
