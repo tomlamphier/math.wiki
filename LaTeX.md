@@ -2,4 +2,4 @@ $\text{abc}$
 ***
 ---
 ___
-\date{\today}
+$`\date{\today}`$
