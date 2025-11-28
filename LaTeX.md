@@ -2,4 +2,4 @@ $\text{abc}$
 ***
 ---
 ___
-$`\texttt{abc}`$
+$`\textbf{abc}`$
