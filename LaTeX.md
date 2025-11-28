@@ -2,4 +2,8 @@ $\text{abc}$
 ***
 ---
 ___
-$`\textsc{abc}`$
+$$
+\begin{center}
+ some text here ...
+\end{center}
+$$
