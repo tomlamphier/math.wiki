@@ -2,4 +2,5 @@ $\text{abc}$
 ***
 $`\bigcup`$
 
-$`\mathcal{A}`$
+$`\newcommand\{\tom}{Thomas Lamphier}`$
+$`\tom`$
