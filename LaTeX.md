@@ -2,4 +2,4 @@ $\text{abc}$
 ***
 $`\bigcup`$
 
-\mathcal{A}
+$`\mathcal{A}`$
