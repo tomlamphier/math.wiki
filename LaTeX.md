@@ -2,5 +2,4 @@ $\text{abc}$
 ***
 $`\bigcup`$
 
-$`\newcommand\{\tom}{Thomas Lamphier}`$
-$`\tom`$
+$`\langle x, y \rangle`$
